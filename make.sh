@@ -1,6 +1,7 @@
 #!/bin/bash
 
 set -euo pipefail
+shopt -s inherit_errexit
 
 dir=${1:-app.freelens.Freelens}
 manifest=${dir}/app.freelens.Freelens.yaml
